@@ -1,6 +1,6 @@
-
+DROP TABLE IF EXISTS customers;
 CREATE TABLE customers (
-    customer_id INT PRIMARY KEY,
+    customer_id INTEGER PRIMARY KEY,
     first_name VARCHAR(50),
     last_name VARCHAR(50),
     email VARCHAR(100),
@@ -14,4 +14,6 @@ VALUES
 (4, 'Emily', 'Davis', 'emily.d@email.com', 'Boston'),
 (5, 'David', 'Wilson', 'david.w@email.com', 'Phoenix');
 
-SELECT * FROM customers;
+SELECT *
+FROM customers
+WHERE city = 'Chicago';
